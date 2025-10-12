@@ -38,7 +38,7 @@ export default function Home() {
           <div className="flex flex-nowrap justify-center gap-8">
             <PokedexCard text={calligraphyTexts[0]} backContent={<>제주도의<br />해변가</>} showButton={true} linkUrl="https://visitkorea.vercel.app/" />
             <PokedexCard text={calligraphyTexts[1]} backContent={<>영화추천</>} showButton={true} linkUrl="https://movie-site-six-sandy.vercel.app/" />
-            <PokedexCard text={calligraphyTexts[2]} />
+            <PokedexCard text={calligraphyTexts[2]} backContent={<>날씨</>} showButton={true} linkUrl="https://nextjs-weather-app-blush.vercel.app/" />
           </div>
         </motion.div>
       </section>
